@@ -1,5 +1,5 @@
 // jomana part 
-
+#include "matrix.h"
 // Multiplication
 bool multiplyMatrix(const Matrix &a, const Matrix &b, Matrix &result)
 {
