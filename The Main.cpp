@@ -1,7 +1,7 @@
 // CSE231s - Matrix Operations (final program)
 #include <iostream>
 #include <string>
-#include "matrix_1.h"
+#include "matrix.h"
 #define NO_DET_MAIN
 #include "test_determinant.cpp"
 using namespace std;
