@@ -12,11 +12,11 @@ bool multiplyMatrix(const Matrix &a, const Matrix &b, Matrix &result)
     {
         for (int j = 0; j < b.getColumns(); j++)
         {
-            float sum = 0;
+             complex<float> sum(0.0f, 0.0f);
 
             for (int k = 0; k < a.getColumns(); k++)
             {
-                float x, y;
+               complex<float> x, y;
 
                 a.getValue(i, k, x);
                 b.getValue(k, j, y);
@@ -51,7 +51,10 @@ bool powerMatrix(const Matrix &a, int exponent, Matrix &result)
         for (int j = 0; j < n; j++)
         {
             // Set diagonal elements to 1, others to 0
-            result.setValue(i, j, (i == j) ? 1 : 0);
+
+            complex<float> val = (i == j) ? complex<float>(1.0f, 0.0f) : complex<float>(0.0f, 0.0f);
+            if (!result.setValue(i, j, val))
+                return false;
         }
     }
 
