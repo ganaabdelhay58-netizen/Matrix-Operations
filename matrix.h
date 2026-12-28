@@ -1,6 +1,6 @@
 
 #pragma once
-
+// \\ Ganna Mohammed 2500210
 #include <iostream>
 #include <complex>
 #include <string>
@@ -285,7 +285,7 @@ public:
         return true;
     }
 
-    // Matrix Addition
+    // Matrix Addition \\ Ganna Mo
     bool addMatrix(const Matrix& other, Matrix& result) const
     {
         if (rows <= 0 || columns <= 0)
